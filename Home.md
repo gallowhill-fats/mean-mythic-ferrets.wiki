@@ -8,7 +8,7 @@ A semantic frame network approach to curriculum representation and adaptive tuto
 
 Mean Mythic Ferrets provides a formal means for designing, managing, comparing and sharing curricula. The curricular knowledge is represented using a knowledge representation, reasoning and acting software system which, allied to a novel frame-based approach to pedagogy, enables the construction of a cognitive agent capable of adapting teaching strategy according to the knowledge base of the learner.
 
-The FrameNet project has created an English-language semantic frame network of approximately 1160 frames, information structures that describe concepts, events, processes, states of affairs and artifacts.
+The [FrameNet](https://framenet.icsi.berkeley.edu/fndrupal/home) project has created an English-language semantic frame network of approximately 1160 frames, information structures that describe concepts, events, processes, states of affairs and artifacts.
 
 It provides an important tool for many tasks in linguistics and artificial intelligence.
 
