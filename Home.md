@@ -14,9 +14,9 @@ The [FrameNet](https://framenet.icsi.berkeley.edu/fndrupal/home) project has cre
 
 It provides an important tool for many tasks in linguistics and artificial intelligence.
 
-This project uses FrameNet to create a semantic frame network---a knowledge base---representing an academic curriculum in terms of intended learning outcomes .
+This project uses FrameNet to model a semantic frame network representing an academic curriculum in terms of intended learning outcomes .
 
-Furthermore, a semantic frame network is then expressed using SNePS---a knowledge representation, reasoning and acting software application. This allows a range of query and inference procedures to be carried out on the curricular knowledge base. 
+Furthermore, a semantic frame network is then expressed as a knowledge base using SNePS---a knowledge representation, reasoning and acting software application. This allows a range of query and inference procedures to be carried out on the curricular knowledge base. 
 
 As an example, the software is used to create a semantic frame network corresponding to a UK GCE A level chemistry curriculum.
 
