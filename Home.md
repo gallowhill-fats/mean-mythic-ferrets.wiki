@@ -16,8 +16,9 @@ It provides an important tool for many tasks in linguistics and artificial intel
 
 This project uses FrameNet to model a semantic frame network representing an academic curriculum in terms of intended learning outcomes .
 
-Furthermore, a semantic frame network is then expressed as a knowledge base using Concurrent SNePS (CSNePS)---a knowledge representation, reasoning and acting software application. This allows a range of query and inference procedures to be carried out on the curricular knowledge base. 
+Furthermore, a semantic frame network is then expressed as a knowledge base using [Concurrent SNePS](https://github.com/SNePS/CSNePS) (CSNePS)---a knowledge representation, reasoning and acting software application. This allows a range of query and inference procedures to be carried out on the curricular knowledge base. 
 
 The main deliverable of MMF is a teaching and learning application that can act as a curriculum modelling tool, an intelligent tutor or an adaptive learning system. The first implementation is based on the GCE A Level chemistry curriculum.
 
+The project is written in Clojure, the language of CSNePS.
 
