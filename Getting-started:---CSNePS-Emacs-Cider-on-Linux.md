@@ -37,3 +37,6 @@ My Leiningen `profiles.clj` file is now
                   :repl {:plugins [[cider/cider-nrepl "0.11.0-SNAPSHOT"]] }}
        }
      }
+
+The Emacs Cider startup should the look something like the following.
+
