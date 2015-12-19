@@ -1,1 +1,1 @@
-There is a wiki page on the original MMF site on how to set up a Clojure repl using Emacs and Cider [Getting started CSNePS/Emacs/CIDER on Linux](https://code.google.com/p/mean-mythic-ferrets/wiki/CsnepsGettingStartedLinux).[  https://code.google.com/p/mean-mythic-ferrets/wiki/CsnepsGettingStartedLinux]
+There is a wiki page on the original MMF site on how to set up a Clojure repl using Emacs and Cider [Getting started CSNePS/Emacs/CIDER on Linux](https://code.google.com/p/mean-mythic-ferrets/wiki/CsnepsGettingStartedLinux).
