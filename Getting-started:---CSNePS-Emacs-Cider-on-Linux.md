@@ -1,6 +1,6 @@
 There is a wiki page on the original MMF site on how to set up a Clojure repl using Emacs and Cider [Getting started CSNePS/Emacs/CIDER on Linux](https://code.google.com/p/mean-mythic-ferrets/wiki/CsnepsGettingStartedLinux).
 
-Times have moved on a bit so here is an update as of December 2010.
+Times have moved on a bit so here is an update as of December 2015.
 
 The OS is Ubuntu 15.04, Vivid Vervet.
 
