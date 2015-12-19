@@ -90,6 +90,6 @@ My CSNePS `project.clj` file is now
        :jvm-opts ["-server"] 
        :main csneps.core.snuser)
 
-The Emacs Cider startup should the look something like the following.
+The Emacs Cider startup should look something like the following.
 
 ![emacs-cider-nrepl](http://i271.photobucket.com/albums/jj137/gallowhillfatshellhippo/emacs-cider_zpsydy7hd0s.png)
