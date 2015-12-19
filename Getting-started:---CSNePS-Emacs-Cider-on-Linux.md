@@ -15,7 +15,7 @@ My Leiningen `profiles.clj` file is now
      :dependencies [[org.clojure/tools.nrepl "0.2.12"]]
      :repl-options {:nrepl-middleware
                  [cider.nrepl.middleware.apropos/wrap-apropos
-                  cider.nrepl.middleware.classpath/wrap-classpath
+                  cider.nrepl.middleware.classpath/wrap-classpath`cider-nrepl`
                   cider.nrepl.middleware.complete/wrap-complete
                   cider.nrepl.middleware.debug/wrap-debug
                   cider.nrepl.middleware.format/wrap-format
