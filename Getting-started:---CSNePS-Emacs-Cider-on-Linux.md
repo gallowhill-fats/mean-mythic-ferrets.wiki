@@ -40,7 +40,7 @@ My Leiningen `profiles.clj` file is now
        }
      }
 
-My CSNePS project.clj file is now
+My CSNePS `project.clj` file is now
 
     (defproject Sneps3-Clojure "1.0.0-SNAPSHOT"
        :description "CSNePS - Concurrent SNePS"
