@@ -8,7 +8,7 @@ There are three major changes: the `org.clojure/tools.nrepl` is now version 0.2.
 
 My Leiningen `profiles.clj` file is now
 
-    `{:user
+     {:user
        {
          :java-cmd "java"
          :plugins [[ cider/cider-nrepl "0.11.0-SNAPSHOT"]]
@@ -36,4 +36,4 @@ My Leiningen `profiles.clj` file is now
                   ;; activated automatically in repl task
                   :repl {:plugins [[cider/cider-nrepl "0.11.0-SNAPSHOT"]] }}
        }
-     }`
+     }
