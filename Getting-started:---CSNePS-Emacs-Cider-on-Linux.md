@@ -8,7 +8,7 @@ There are three major changes: the `org.clojure/tools.nrepl` is now version 0.2.
 
 My Leiningen `profiles.clj` file is now
 
-`{:user
+    `{:user
    {
      :java-cmd "java"
      :plugins [[ cider/cider-nrepl "0.11.0-SNAPSHOT"]]
@@ -29,7 +29,7 @@ My Leiningen `profiles.clj` file is now
                   cider.nrepl.middleware.resource/wrap-resource
                   cider.nrepl.middleware.stacktrace/wrap-stacktrace
                   cider.nrepl.middleware.test/wrap-test
-                  cider.nrepl.middleware.trace/wrap-trace
+                  cider.nrepl.middleware.trace/wrap-trace`cider-nrepl`
                   cider.nrepl.middleware.out/wrap-out
                   cider.nrepl.middleware.undef/wrap-undef]}
      :profiles {
