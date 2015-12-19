@@ -61,7 +61,7 @@ My CSNePS `project.clj` file is now
                       [net.sf.jung/jung-3d "2.0.1"]
                       [junit/junit "3.8.2"]
                       [jdom/jdom "1.0"]
-                      [org.freehep/freehep-graphicsio "2.1.4"]
+                      [org.freehep/freehep-graphicsio "2.1.4"]![emacs-cider-nrepl](http://i271.photobucket.com/albums/jj137/gallowhillfatshellhippo/emacs-cider_zpsydy7hd0s.png)
                       [org.freehep/freehep-export "2.1.3"]
                       [org.freehep/freehep-graphicsio-emf "2.1.4"]
                       [org.freehep/freehep-graphicsio-java "2.1.4"]
@@ -76,7 +76,7 @@ My CSNePS `project.clj` file is now
                       [net.xeon/jspf.core "1.0.2"]
                       ;;[com.datomic/datomic-pro "0.9.5327"]
                       ]
-       :dev [[org.clojure/tools.namespace "0.2.4"]]
+       :dev [[org.clojure/![emacs-cider-nrepl](http://i271.photobucket.com/albums/jj137/gallowhillfatshellhippo/emacs-cider_zpsydy7hd0s.png)tools.namespace "0.2.4"]]
        :local-repo "local_maven_repo"
        :repositories [["FreeHEP" "http://java.freehep.org/maven2"]
                       ["jpedal" "http://maven.geomajas.org"]
@@ -92,3 +92,4 @@ My CSNePS `project.clj` file is now
 
 The Emacs Cider startup should the look something like the following.
 
+![emacs-cider-nrepl](http://i271.photobucket.com/albums/jj137/gallowhillfatshellhippo/emacs-cider_zpsydy7hd0s.png)
