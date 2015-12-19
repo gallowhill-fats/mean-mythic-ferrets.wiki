@@ -2,6 +2,8 @@ There is a wiki page on the original MMF site on how to set up a Clojure repl us
 
 Times have moved on a bit so here is an update as of December 2010.
 
+The OS is Ubuntu 15.04, Vivid Vervet.
+
 Emacs 24.5 is now out but I have stayed with 24.4.
 
 There are three major changes: the `org.clojure/tools.nrepl` is now version 0.2.12; the `cider-nrepl` is now at version 0.11.0-SNAPSHOT and Clojure 1.7 must be used.
